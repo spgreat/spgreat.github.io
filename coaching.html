@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Academic Writing and Research Coaching — Siobhan Greatorex-Voith</title>
+  <meta name="description" content="One-on-one academic writing and research coaching for high school, college, and graduate students, from a Harvard instructor and former Writing Center fellow."/>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #1a1a1a; --warm: #f7f5f1; --slate: #586270; --accent: #2d6a7f;
+      --accent-lt: #c8dfe8; --rule: #dedad3; --white: #ffffff;
+      --serif: 'Libre Baskerville', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); font-weight: 300; color: var(--ink); background: var(--white); font-size: 17px; line-height: 1.75; }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 4rem; background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule);
+    }
+    .nav-name { font-family: var(--serif); font-size: 0.9rem; color: var(--ink); text-decoration: none; }
+    .nav-back { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.06em; color: var(--accent); text-decoration: none; }
+    .nav-back:hover { opacity: 0.75; }
+
+    #hero { min-height: 50vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 9rem 4rem 5rem; max-width: 860px; }
+    .hero-eyebrow { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; display: block; }
+    .hero-name { font-family: var(--serif); font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1.2; margin-bottom: 1.4rem; }
+    .hero-lede { font-size: 1.05rem; color: var(--slate); max-width: 640px; line-height: 1.8; margin-bottom: 2rem; }
+    .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.05em; text-decoration: none; border-radius: 2px; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: var(--white); }
+    .btn-primary:hover { background: #235a6c; }
+    .btn-outline { border: 1px solid var(--rule); color: var(--slate); }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+    section { padding: 5.5rem 4rem; }
+    section:nth-of-type(even) { background: var(--warm); }
+    .section-inner { max-width: 900px; margin: 0 auto; }
+    .section-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; display: block; }
+    .section-heading { font-family: var(--serif); font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.25; margin-bottom: 1rem; font-weight: 700; }
+    .section-rule { width: 2.4rem; height: 2px; background: var(--accent-lt); margin-bottom: 2.4rem; }
+    .prose p { font-size: 0.95rem; color: var(--slate); line-height: 1.8; margin-bottom: 1.1rem; max-width: 720px; }
+    .prose p:last-child { margin-bottom: 0; }
+    .prose a { color: var(--accent); }
+
+    .entry { margin-bottom: 2.8rem; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-heading { font-family: var(--serif); font-size: 1.05rem; margin-bottom: 0.75rem; padding-bottom: 0.6rem; border-bottom: 2px solid var(--accent-lt); }
+    .entry p { font-size: 0.92rem; color: var(--slate); line-height: 1.75; margin-bottom: 0.8rem; max-width: 720px; }
+    .entry p:last-child { margin-bottom: 0; }
+
+    #contact { background: #1a2830; color: var(--white); }
+    #contact .section-label { color: var(--accent-lt); }
+    #contact .section-heading { color: var(--white); }
+    #contact .section-rule { background: var(--accent); opacity: 0.4; }
+    .contact-body { color: #9fb0bb; line-height: 1.8; max-width: 680px; }
+    .contact-body p { margin-bottom: 1rem; }
+    .contact-body a { color: var(--accent-lt); }
+    #contact .btn-outline { border-color: rgba(255,255,255,0.25); color: var(--accent-lt); }
+    #contact .btn-outline:hover { border-color: var(--accent-lt); }
+
+    footer { background: #111; color: #555; text-align: center; padding: 1.4rem; font-size: 0.76rem; }
+    @media (max-width: 860px) {
+      nav { padding: 1rem 1.5rem; }
+      #hero { padding: 7rem 1.5rem 3rem; }
+      section { padding: 4rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-name">Siobhan Greatorex-Voith</a>
+  <a href="index.html" class="nav-back">← Main profile</a>
+</nav>
+
+<!-- HERO -->
+<div id="hero">
+  <span class="hero-eyebrow">Coaching · Writing · Research</span>
+  <h1 class="hero-name">Academic Writing and Research Coaching</h1>
+  <p class="hero-lede">I offer independent, one-on-one coaching for high school, college, and graduate students working on academic writing or research.</p>
+  <div class="hero-cta">
+    <a href="mailto:sgreatorexvoith@gmail.com?subject=Writing%20coaching%20inquiry" class="btn btn-primary">Ask about writing coaching</a>
+    <a href="coaching-policies.html" class="btn btn-outline">Coaching policies</a>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section id="intro">
+  <div class="section-inner">
+    <div class="prose">
+      <p>I’ve spent more than a decade teaching and advising at Harvard, with a focus on psychology and sociology. As a fellow at the Harvard Writing Center, I worked with undergraduate and graduate students across disciplines on everything from early ideas to thesis revisions. I’ve also advised senior theses in sociology and social studies and mentored high school students through independent research projects, from their first question to their final paper.</p>
+      <p>Bring an assignment prompt, notes, a reading list, or a draft. We’ll start with what you have. If you’re planning a project, we can narrow your research question or think through which methods fit it. If you’re writing, we can work on turning a reading list into a literature review, connecting your findings to your argument, or deciding what to revise first. I can also give feedback on how you structure your argument and use evidence, or offer line-by-line suggestions for clearer, more concise prose.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MEETINGS -->
+<section id="meetings">
+  <div class="section-inner">
+    <h2 class="section-heading">How do meetings work?</h2>
+    <div class="section-rule"></div>
+    <div class="prose">
+      <p>We’ll meet over Zoom and decide how to use the time based on what you’re working on. We can work through a draft together live, or you can arrange for written feedback before we meet. My goal is to help you make decisions about your own writing and leave with a next step you know how to take.</p>
+      <p>See <a href="coaching-policies.html">Coaching policies</a> for rates and details on preparation, payment, and cancellations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <h2 class="section-heading">Interested in working together?</h2>
+    <div class="section-rule"></div>
+    <div class="contact-body">
+      <p>Tell me what you’re working on, where you’d like help, and when it’s due. It’s also helpful to know your academic level and the length or scope of the project. Once we’ve agreed to work together, I’ll send you a Calendly link to book a time.</p>
+    </div>
+    <div class="hero-cta" style="margin-top:1.6rem;">
+      <a href="mailto:sgreatorexvoith@gmail.com?subject=Writing%20coaching%20inquiry" class="btn btn-primary">Ask about writing coaching</a>
+      <a href="coaching-policies.html" class="btn btn-outline">Coaching policies</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Siobhan Greatorex-Voith &nbsp;·&nbsp; Cambridge, MA</p>
+</footer>
+
+</body>
+</html>

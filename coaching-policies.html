@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coaching Policies — Siobhan Greatorex-Voith</title>
+  <meta name="robots" content="noindex"/>
+  <meta name="description" content="Booking, payment, preparation, cancellation, and privacy policies for academic writing and research coaching."/>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #1a1a1a; --warm: #f7f5f1; --slate: #586270; --accent: #2d6a7f;
+      --accent-lt: #c8dfe8; --rule: #dedad3; --white: #ffffff;
+      --serif: 'Libre Baskerville', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); font-weight: 300; color: var(--ink); background: var(--white); font-size: 17px; line-height: 1.75; }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1rem 4rem; background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule);
+    }
+    .nav-name { font-family: var(--serif); font-size: 0.9rem; color: var(--ink); text-decoration: none; }
+    .nav-back { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.06em; color: var(--accent); text-decoration: none; }
+    .nav-back:hover { opacity: 0.75; }
+
+    #hero { min-height: 50vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 9rem 4rem 5rem; max-width: 860px; }
+    .hero-eyebrow { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; display: block; }
+    .hero-name { font-family: var(--serif); font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1.2; margin-bottom: 1.4rem; }
+    .hero-lede { font-size: 1.05rem; color: var(--slate); max-width: 640px; line-height: 1.8; margin-bottom: 2rem; }
+    .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 0.7rem 1.5rem; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.05em; text-decoration: none; border-radius: 2px; transition: all 0.2s; }
+    .btn-primary { background: var(--accent); color: var(--white); }
+    .btn-primary:hover { background: #235a6c; }
+    .btn-outline { border: 1px solid var(--rule); color: var(--slate); }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+    section { padding: 5.5rem 4rem; }
+    section:nth-of-type(even) { background: var(--warm); }
+    .section-inner { max-width: 900px; margin: 0 auto; }
+    .section-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; display: block; }
+    .section-heading { font-family: var(--serif); font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.25; margin-bottom: 1rem; }
+    .section-rule { width: 2.4rem; height: 2px; background: var(--accent-lt); margin-bottom: 2.4rem; }
+    .prose p { font-size: 0.95rem; color: var(--slate); line-height: 1.8; margin-bottom: 1.1rem; max-width: 720px; }
+    .prose p:last-child { margin-bottom: 0; }
+    .prose a { color: var(--accent); }
+
+    .entry { margin-bottom: 2.8rem; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-heading { font-family: var(--serif); font-size: 1.05rem; margin-bottom: 0.75rem; padding-bottom: 0.6rem; border-bottom: 2px solid var(--accent-lt); }
+    .entry p { font-size: 0.92rem; color: var(--slate); line-height: 1.75; margin-bottom: 0.8rem; max-width: 720px; }
+    .entry p:last-child { margin-bottom: 0; }
+
+    #contact { background: #1a2830; color: var(--white); }
+    #contact .section-label { color: var(--accent-lt); }
+    #contact .section-heading { color: var(--white); }
+    #contact .section-rule { background: var(--accent); opacity: 0.4; }
+    .contact-body { color: #9fb0bb; line-height: 1.8; max-width: 680px; }
+    .contact-body p { margin-bottom: 1rem; }
+    .contact-body a { color: var(--accent-lt); }
+    #contact .btn-outline { border-color: rgba(255,255,255,0.25); color: var(--accent-lt); }
+    #contact .btn-outline:hover { border-color: var(--accent-lt); }
+
+    footer { background: #111; color: #555; text-align: center; padding: 1.4rem; font-size: 0.76rem; }
+    @media (max-width: 860px) {
+      nav { padding: 1rem 1.5rem; }
+      #hero { padding: 7rem 1.5rem 3rem; }
+      section { padding: 4rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-name">Siobhan Greatorex-Voith</a>
+  <a href="coaching.html" class="nav-back">← Writing coaching</a>
+</nav>
+
+<!-- HERO -->
+<div id="hero">
+  <span class="hero-eyebrow">Academic Writing and Research Coaching</span>
+  <h1 class="hero-name">Coaching Policies</h1>
+  <p class="hero-lede">How booking, payment, preparation, and cancellations work.</p>
+  <div class="hero-cta">
+    <a href="mailto:sgreatorexvoith@gmail.com?subject=Writing%20coaching%20inquiry" class="btn btn-primary">Ask about writing coaching</a>
+  </div>
+</div>
+
+<section id="policies">
+  <div class="section-inner">
+    <div class="entry">
+      <h3 class="entry-heading">Booking and payment</h3>
+      <p>When you get in touch, we’ll discuss what you’re working on and what kind of support would be helpful. Once we’ve agreed to work together, I’ll confirm the price and send you a Calendly link. For a single session, you’ll pay through Calendly when you book. Payment confirms your Zoom session.</p>
+      <p>If someone else is paying, I’ll send them a separate payment link and send you the scheduling link once payment comes through.</p>
+    </div>
+
+    <div class="entry">
+      <h3 class="entry-heading">Prepaid packages</h3>
+      <p>I offer discounted rates for prepaid packages of multiple sessions. We’ll agree on the number and length of the sessions and the total price before I send you a package checkout link. You’ll pay the full amount through Calendly before scheduling the included sessions.</p>
+    </div>
+
+    <div class="entry">
+      <h3 class="entry-heading">Coaching and preparation</h3>
+      <p>I can help you refine a research question, think through methods, organize an argument, or revise a draft. We can work through your writing live, or you can arrange for written feedback before we meet. I can offer line-by-line suggestions for clarity and concision. You decide which suggestions to use, make your own revisions, and submit your own work.</p>
+      <p>If we’ve arranged advance reading or written feedback, I’ll begin once payment comes through. That work counts toward your booked time. For example, if I spend 20 minutes reviewing and commenting on your draft before a one-hour session, we’ll have 40 minutes together on Zoom. If you’d like additional time, I’ll confirm the extra time and cost with whoever is paying before going ahead.</p>
+    </div>
+
+    <div class="entry">
+      <h3 class="entry-heading">Cancellations and rescheduling</h3>
+      <p>Please let me know at least 24 hours before your session if you need to cancel or reschedule.</p>
+      <p>For a single session, if you give at least 24 hours’ notice, I’ll refund your payment or apply it to a new session, whichever you prefer. If I’ve already completed any advance work we agreed on, I’ll charge for that time and refund or credit the rest.</p>
+      <p>For a package session, if you give at least 24 hours’ notice, you can rebook the session. Any agreed advance work I’ve already completed counts toward the rescheduled session.</p>
+      <p>If you cancel or reschedule with less than 24 hours’ notice, or miss your appointment, the full session fee applies. For prepaid packages, this uses one session.</p>
+      <p>If you end a package early, I’ll refund the unused balance after accounting for any sessions already used or charged and any agreed advance work that hasn’t already been counted toward a session.</p>
+    </div>
+
+    <div class="entry">
+      <h3 class="entry-heading">Privacy</h3>
+      <p>If someone else pays for your coaching, I handle billing with that person. I share drafts and feedback directly with you and ask for your permission before sharing them with anyone else.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Siobhan Greatorex-Voith &nbsp;·&nbsp; Cambridge, MA</p>
+</footer>
+
+</body>
+</html>
