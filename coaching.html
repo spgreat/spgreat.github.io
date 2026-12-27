@@ -4,7 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Academic Writing and Research Coaching — Siobhan Greatorex-Voith</title>
-  <meta name="description" content="One-on-one academic writing and research coaching for high school, college, and graduate students, from a Harvard instructor and former Writing Center fellow."/>
+  <meta name="description" content="One-on-one academic writing and research coaching for high school, college, and graduate students, from a Harvard instructor, Writing Center fellow, and research methods advisor."/>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -44,7 +44,7 @@
     .section-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; display: block; }
     .section-heading { font-family: var(--serif); font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.25; margin-bottom: 1rem; font-weight: 700; }
     .section-rule { width: 2.4rem; height: 2px; background: var(--accent-lt); margin-bottom: 2.4rem; }
-    .prose p { font-size: 0.95rem; color: var(--slate); line-height: 1.8; margin-bottom: 1.1rem; max-width: 720px; }
+    .prose p { font-size: 1.02rem; color: #4a5461; line-height: 1.8; margin-bottom: 1.1rem; max-width: 720px; }
     .prose p:last-child { margin-bottom: 0; }
     .prose a { color: var(--accent); }
 
@@ -69,7 +69,24 @@
       nav { padding: 1rem 1.5rem; }
       #hero { padding: 7rem 1.5rem 3rem; }
       section { padding: 4rem 1.5rem; }
+      .card-grid { grid-template-columns: 1fr; }
     }
+
+    .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+    .card { padding: 1.8rem; background: var(--white); border: 1px solid var(--rule); border-radius: 3px; }
+    .card h3 { font-family: var(--serif); font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-bottom: 0.7rem; }
+    .card p { font-size: 1rem; color: #4a5461; line-height: 1.7; margin-bottom: 0.8rem; }
+    .card p:last-child { margin-bottom: 0; }
+    .card-stack { display: flex; flex-direction: column; gap: 1.2rem; max-width: 820px; }
+    .card-stack .card { background: var(--warm); border: none; border-left: 3px solid var(--accent); }
+    .after-cards { margin-top: 2rem; }
+    .quotes { display: flex; flex-direction: column; gap: 1rem; margin-top: 0.5rem; max-width: 720px; }
+    .quote { padding: 1.2rem 1.4rem; border-left: 3px solid var(--accent-lt); background: var(--white); }
+    .quote p { font-size: 0.9rem; color: var(--slate); font-style: italic; line-height: 1.65; margin-bottom: 0.4rem; }
+    .quote cite { font-size: 0.74rem; color: var(--accent); font-style: normal; font-weight: 600; }
+    .ask-list { list-style: none; margin: 0 0 1.2rem; max-width: 680px; }
+    .ask-list li { color: #9fb0bb; padding: 0.15rem 0 0.15rem 1.2rem; position: relative; }
+    .ask-list li::before { content: '—'; position: absolute; left: 0; color: var(--accent-lt); }
   </style>
 </head>
 <body>
@@ -83,7 +100,7 @@
 <div id="hero">
   <span class="hero-eyebrow">Coaching · Writing · Research</span>
   <h1 class="hero-name">Academic Writing and Research Coaching</h1>
-  <p class="hero-lede">I offer independent, one-on-one coaching for high school, college, and graduate students working on academic writing or research.</p>
+  <p class="hero-lede">I help students get unstuck on academic writing and research, whether that means narrowing a big idea, organizing a project, or deciding what to revise first. I offer independent, one-on-one coaching for high school, college, and graduate students.</p>
   <div class="hero-cta">
     <a href="mailto:sgreatorexvoith@gmail.com?subject=Writing%20coaching%20inquiry" class="btn btn-primary">Ask about writing coaching</a>
     <a href="coaching-policies.html" class="btn btn-outline">Coaching policies</a>
@@ -94,8 +111,58 @@
 <section id="intro">
   <div class="section-inner">
     <div class="prose">
-      <p>I’ve spent more than a decade teaching and advising at Harvard, with a focus on psychology and sociology. As a fellow at the Harvard Writing Center, I worked with undergraduate and graduate students across disciplines on everything from early ideas to thesis revisions. I’ve also advised senior theses in sociology and social studies and mentored high school students through independent research projects, from their first question to their final paper.</p>
-      <p>Bring an assignment prompt, notes, a reading list, or a draft. We’ll start with what you have. If you’re planning a project, we can narrow your research question or think through which methods fit it. If you’re writing, we can work on turning a reading list into a literature review, connecting your findings to your argument, or deciding what to revise first. I can also give feedback on how you structure your argument and use evidence, or offer line-by-line suggestions for clearer, more concise prose.</p>
+      <p>I’ve spent more than a decade teaching and advising at Harvard, with a focus on psychology and sociology. As a fellow at the Harvard Writing Center and a research methods advisor, I’ve worked with undergraduate and graduate students across disciplines on everything from early ideas to thesis revisions. I’ve also advised senior theses in sociology and social studies and mentored high school students through independent research projects, from their first question to their final paper.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW I WORK -->
+<section id="how-i-work">
+  <div class="section-inner">
+    <h2 class="section-heading">How I work</h2>
+    <div class="section-rule"></div>
+    <div class="card-grid">
+      <div class="card">
+        <h3>We start with what you have.</h3>
+        <p>Bring an assignment prompt, notes, a reading list, or a draft. There’s no need to have it figured out first.</p>
+      </div>
+      <div class="card">
+        <h3>Your work stays yours.</h3>
+        <p>I can give feedback on structure and evidence and offer line-by-line suggestions for clearer, more concise prose. You decide what to use, make your own revisions, and submit your own work.</p>
+      </div>
+      <div class="card">
+        <h3>You leave with a next step.</h3>
+        <p>My goal is to help you make decisions about your own writing and leave each session knowing what to do next.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IT'S FOR -->
+<section id="who-its-for">
+  <div class="section-inner">
+    <h2 class="section-heading">Who it’s for</h2>
+    <div class="section-rule"></div>
+    <div class="card-stack">
+      <div class="card">
+        <h3>High school students</h3>
+        <p>If you’re working on an independent research project or a major paper, I can help you break it into steps.</p>
+        <p>I’ve helped 47 high school students take a research project from idea to publication.</p>
+      </div>
+      <div class="card">
+        <h3>College students</h3>
+        <p>If you’re making sense of an assignment, a seminar paper, or a thesis, I can help you decide what to work on first.</p>
+        <p>I’ve served as an academic mentor, advisor, teacher, and writing fellow at Harvard College since 2014.</p>
+      </div>
+      <div class="card">
+        <h3>Graduate students</h3>
+        <p>If you’re shaping a research question, choosing methods, building a literature review, or revising a chapter, I can help with each step.</p>
+        <p>I’m a PhD candidate in sociology at Harvard. I’ve advised graduate students on research design, interview methods, IRB preparation, and grant applications; worked with IRBs at UVA, Harvard, and Stanford; and received 11 grants totaling over $200,000, including the NSF Graduate Research Fellowship. I’ve also managed over $6 million in research funding and written major grants for research and nonprofit organizations.</p>
+      </div>
+    </div>
+    <div class="prose after-cards">
+      <p>You don’t need to be struggling to benefit. Many students come with a strong idea and want to sharpen it.</p>
+      <p>If you’re planning a project, we can narrow your research question or think through which methods fit it. If you’re writing, we can work on turning a reading list into a literature review, connecting your findings to your argument, or deciding what to revise first.</p>
     </div>
   </div>
 </section>
@@ -107,7 +174,30 @@
     <div class="section-rule"></div>
     <div class="prose">
       <p>We’ll meet over Zoom and decide how to use the time based on what you’re working on. We can work through a draft together live, or you can arrange for written feedback before we meet. My goal is to help you make decisions about your own writing and leave with a next step you know how to take.</p>
+      <p>I’ll confirm the price after we talk about what you need. Sessions are typically 60 minutes.</p>
       <p>See <a href="coaching-policies.html">Coaching policies</a> for booking and payment details.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STUDENT QUOTES -->
+<section id="students-say">
+  <div class="section-inner">
+    <h2 class="section-heading">What students say</h2>
+    <div class="section-rule"></div>
+    <div class="quotes">
+      <div class="quote">
+        <p>“My mentor helped me come up with schedules, make a large idea more narrow and specific, revise the draft from grammar to concepts, and answer my questions.”</p>
+        <cite>Student, independent research mentorship</cite>
+      </div>
+      <div class="quote">
+        <p>“She came prepared for every meeting and responded very promptly and well to my emails, and we always spent some time talking about how my research connects to current events and trends. It was fun to have mini discussions with her about how the content is still a problem in everyday life.”</p>
+        <cite>Student, independent research mentorship</cite>
+      </div>
+      <div class="quote">
+        <p>“[E]very single minute she was so focused and so present on our discussion! … She also gave me great comments and feedback on the work I submitted prior to the meeting.”</p>
+        <cite>Student, independent research mentorship</cite>
+      </div>
     </div>
   </div>
 </section>
@@ -118,7 +208,17 @@
     <h2 class="section-heading">Interested in working together?</h2>
     <div class="section-rule"></div>
     <div class="contact-body">
-      <p>Tell me what you’re working on, where you’d like help, and when it’s due. It’s also helpful to know your academic level and the length or scope of the project. Once we’ve agreed to work together, I’ll send you a Calendly link to book a time.</p>
+      <p>Tell me:</p>
+    </div>
+    <ul class="ask-list">
+      <li>what you’re working on</li>
+      <li>where you’d like help</li>
+      <li>when it’s due</li>
+      <li>your academic level</li>
+      <li>the length or scope of the project</li>
+    </ul>
+    <div class="contact-body">
+      <p>Once we’ve agreed to work together, I’ll send you a Calendly link to book a time.</p>
     </div>
     <div class="hero-cta" style="margin-top:1.6rem;">
       <a href="mailto:sgreatorexvoith@gmail.com?subject=Writing%20coaching%20inquiry" class="btn btn-primary">Ask about writing coaching</a>
