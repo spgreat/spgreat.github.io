@@ -72,6 +72,11 @@
       #hero { padding: 7rem 1.5rem 3rem; }
       section { padding: 4rem 1.5rem; }
     }
+    .card-stack { display: flex; flex-direction: column; gap: 1.2rem; max-width: 820px; }
+    .card { padding: 1.8rem; background: var(--warm); border-left: 3px solid var(--accent); border-radius: 3px; }
+    .card h3 { font-family: var(--serif); font-size: 1.1rem; font-weight: 700; line-height: 1.35; margin-bottom: 0.8rem; }
+    .card p { font-size: 1rem; color: #4a5461; line-height: 1.7; margin-bottom: 0.8rem; }
+    .card p:last-child { margin-bottom: 0; }
   </style>
 </head>
 <body>
@@ -93,25 +98,26 @@
 
 <section id="policies">
   <div class="section-inner">
-    <div class="entry">
-      <h3 class="entry-heading">Booking and payment</h3>
+    <div class="card-stack">
+    <div class="card">
+      <h3>Booking and payment</h3>
       <p>When you get in touch, we’ll discuss what you’re working on and what kind of support would be helpful. Once we’ve agreed to work together, I’ll confirm the price and send you a Calendly link. For a single session, you’ll pay through Calendly when you book. Payment confirms your Zoom session.</p>
       <p>If someone else is paying, I’ll send them a separate payment link and send you the scheduling link once payment comes through.</p>
     </div>
 
-    <div class="entry">
-      <h3 class="entry-heading">Prepaid packages</h3>
+    <div class="card">
+      <h3>Prepaid packages</h3>
       <p>If you’d like to prepay for several sessions, I’ll confirm the number of sessions, how long they’ll be, and the total price before you pay. Once payment is complete, I’ll send you a link to schedule the sessions.</p>
     </div>
 
-    <div class="entry">
-      <h3 class="entry-heading">Coaching and preparation</h3>
+    <div class="card">
+      <h3>Coaching and preparation</h3>
       <p>I can help you refine a research question, think through methods, organize an argument, or revise a draft. We can work through your writing live, or you can arrange for written feedback before we meet. I can offer line-by-line suggestions for clarity and concision. You decide which suggestions to use, make your own revisions, and submit your own work.</p>
       <p>If we’ve arranged advance reading or written feedback, I’ll begin once payment comes through. That work counts toward your booked time. For example, if I spend 20 minutes reviewing and commenting on your draft before a one-hour session, we’ll have 40 minutes together on Zoom. If you’d like additional time, I’ll confirm the extra time and cost with whoever is paying before going ahead.</p>
     </div>
 
-    <div class="entry">
-      <h3 class="entry-heading">Cancellations and rescheduling</h3>
+    <div class="card">
+      <h3>Cancellations and rescheduling</h3>
       <p>Please let me know at least 24 hours before your session if you need to cancel or reschedule.</p>
       <p>For a single session, if you give at least 24 hours’ notice, I’ll refund your payment or apply it to a new session, whichever you prefer. If I’ve already completed any advance work we agreed on, I’ll charge for that time and refund or credit the rest.</p>
       <p>For a package session, if you give at least 24 hours’ notice, you can rebook the session. Any agreed advance work I’ve already completed counts toward the rescheduled session.</p>
@@ -119,9 +125,10 @@
       <p>If you end a package early, I’ll refund the unused balance after accounting for any sessions already used or charged and any agreed advance work that hasn’t already been counted toward a session.</p>
     </div>
 
-    <div class="entry">
-      <h3 class="entry-heading">Privacy</h3>
+    <div class="card">
+      <h3>Privacy</h3>
       <p>If someone else pays for your coaching, I handle billing with that person. I share drafts and feedback directly with you and ask for your permission before sharing them with anyone else.</p>
+    </div>
     </div>
   </div>
 </section>
